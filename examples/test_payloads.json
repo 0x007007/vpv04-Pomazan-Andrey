@@ -1,0 +1,4 @@
+{
+  "celsius_to_fahrenheit": [0, 20, 36.6, 100, -40],
+  "fahrenheit_to_celsius": [32, 68, 98.6, 212, -40]
+}

@@ -6,7 +6,7 @@ Python-скрипт для перевода температуры между ш
 
 1. Клонировать репозиторий:
 ```bash
-git clone <url-репозитория>
+git clone https://github.com/0x007007/vpv04-Pomazan-Andrey
 cd vpv04-Pomazan-Andrey
 
 ```
